@@ -310,6 +310,31 @@ body {
   font-weight: bold;
 }
 
+.storia p {
+  margin-bottom: 16px;
+}
+
+.mappa {
+  margin: 24px 0;
+  padding: 6px;
+  background-color: #f1e9d6;
+  border: 2px solid #22201a;
+  box-shadow: 3px 3px 0 #d8c9a4;
+}
+
+.mappa img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mappa figcaption {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #4d4631;
+}
+
 .blocco {
   margin-top: 30px;
 }

@@ -1,56 +1,7 @@
-var json_dati1GM = {
-  "titolo_rapporto": "Quadro Generale - Prima Guerra Mondiale",
-  "timbro": "Consultabile",
-  "riferimento": "1917/CAP-01",
-  "introduzione": "Il contesto in cui nasce Caporetto: la guerra più estesa e logorante che l'Europa avesse mai conosciuto.",
-  "dati": [
-    { "chiave": "Nome Evento", "valore": "Prima Guerra Mondiale (La Grande Guerra)" },
-    { "chiave": "Periodo", "valore": "28 Luglio 1914 - 11 Novembre 1918" },
-    { "chiave": "Durata", "valore": "4 anni, 3 mesi e 14 giorni" },
-    { "chiave": "Teatri Operativi", "valore": "Europa, Africa, Asia, Medio Oriente" },
-    { "chiave": "Alleanze", "valore": "Triplice Intesa (Francia, Regno Unito, Russia, poi Italia e USA) contro Potenze Centrali (Germania, Austria-Ungheria, Impero Ottomano, Bulgaria)" },
-    { "chiave": "Ingresso dell'Italia", "valore": "24 Maggio 1915, dopo il Patto di Londra (26 Aprile 1915)" },
-    { "chiave": "Fronte italiano", "valore": "Oltre 600 km, dallo Stelvio al mare Adriatico" }
-  ],
-  "grafico": {
-    "titolo": "Militari morti per schieramento (stime)",
-    "barre": [
-      { "nome": "Germania", "valore": 2000, "testo": "circa 2.000.000" },
-      { "nome": "Russia", "valore": 1800, "testo": "circa 1.800.000" },
-      { "nome": "Francia", "valore": 1400, "testo": "circa 1.400.000" },
-      { "nome": "Austria-Ungheria", "valore": 1100, "testo": "circa 1.100.000" },
-      { "nome": "Impero britannico", "valore": 900, "testo": "circa 900.000" },
-      { "nome": "Impero ottomano", "valore": 800, "testo": "circa 800.000" },
-      { "nome": "Italia", "valore": 650, "testo": "circa 650.000", "evidenza": true }
-    ],
-    "nota": "Ordini di grandezza: le fonti storiche danno cifre diverse."
-  },
-  "liste": [
-    {
-      "titolo": "Caratteristiche della guerra",
-      "voci": [
-        "Guerra di trincea e di logoramento.",
-        "Introduzione di armi chimiche, carri armati e aviazione.",
-        "Crollo di quattro imperi: Tedesco, Austro-Ungarico, Russo e Ottomano."
-      ]
-    },
-    {
-      "titolo": "Le battaglie dell'Isonzo",
-      "voci": [
-        "Dodici battaglie tra giugno 1915 e novembre 1917, sempre sullo stesso fronte.",
-        "Le prime undici portano a pochi chilometri di avanzata, a costo di perdite enormi.",
-        "Agosto 1916: l'Italia conquista Gorizia (sesta battaglia).",
-        "Agosto-settembre 1917: undicesima battaglia, sull'altopiano della Bainsizza.",
-        "Ottobre 1917: la dodicesima battaglia è Caporetto, e a muoversi è il nemico."
-      ]
-    }
-  ]
-};
-
 var json_cause_caporetto = {
   "titolo_rapporto": "Le cause della disfatta",
   "timbro": "Riservato",
-  "riferimento": "1917/CAP-02",
+  "riferimento": "1917/CAP-08",
   "introduzione": "Caporetto non ha una causa sola. Gli storici parlano di errori italiani e di una preparazione austro-tedesca eccezionale.",
   "dati": [
     { "chiave": "Chi attacca", "valore": "14ª Armata austro-tedesca, creata apposta per l'offensiva" },
@@ -89,37 +40,10 @@ var json_cause_caporetto = {
   ]
 };
 
-var json_cronologia_caporetto = {
-  "titolo_rapporto": "Diario di Battaglia - Caporetto (Ottobre 1917)",
-  "timbro": "Urgente",
-  "riferimento": "1917/CAP-03",
-  "introduzione": "Dodici giorni per passare dall'Isonzo al Piave: oltre cento chilometri di ritirata.",
-  "dati": [
-    { "chiave": "Inizio Offensiva", "valore": "24 Ottobre 1917, ore 02:00" },
-    { "chiave": "Nome ufficiale", "valore": "Dodicesima battaglia dell'Isonzo" },
-    { "chiave": "Comando Italiano", "valore": "Generale Luigi Cadorna (sostituito poi da Armando Diaz)" },
-    { "chiave": "Comando Nemico", "valore": "Generale Otto von Below (14ª Armata austro-tedesca)" },
-    { "chiave": "Tattica Nemica", "valore": "Infiltrazione profonda, aggiramento trincee, uso massiccio di gas." },
-    { "chiave": "Distanza percorsa", "valore": "Oltre 100 km, dall'Isonzo al Piave" }
-  ],
-  "cronologia": [
-    { "data": "24/10, ore 02:00", "testo": "Granate a gas sulla conca di Plezzo e poi bombardamento generale. All'alba attacca la fanteria." },
-    { "data": "24/10, sera", "testo": "Sfondamento tra Plezzo e Tolmino: le truppe tedesche entrano a Caporetto (Kobarid)." },
-    { "data": "26/10", "testo": "Il giovane tenente Erwin Rommel conquista il Monte Matajur. Cadorna ordina il ripiegamento generale verso il Tagliamento." },
-    { "data": "27/10", "testo": "Cividale cade in mano nemica. Strade e ponti sono bloccati da soldati e profughi." },
-    { "data": "28/10", "testo": "Udine, già lasciata dal Comando Supremo, viene occupata. Cadorna diffonde il bollettino che accusa le truppe." },
-    { "data": "30/10", "testo": "Vittorio Emanuele Orlando forma il nuovo governo al posto di Boselli." },
-    { "data": "2/11", "testo": "Gli austro-tedeschi passano il Tagliamento: la ritirata continua verso il Piave." },
-    { "data": "5-6/11", "testo": "Conferenza di Rapallo: gli Alleati decidono di mandare truppe in Italia." },
-    { "data": "8-9/11", "testo": "Armando Diaz sostituisce Cadorna. L'esercito si assesta sulla nuova linea difensiva sul fiume Piave." },
-    { "data": "Metà novembre", "testo": "Le battaglie d'arresto sul Piave e sul Monte Grappa fermano l'avanzata nemica." }
-  ]
-};
-
 var json_protagonisti = {
   "titolo_rapporto": "Protagonisti e testimoni",
   "timbro": "Personale",
-  "riferimento": "1917/CAP-04",
+  "riferimento": "1917/CAP-09",
   "introduzione": "Chi decise, chi attaccò, chi raccontò. Tra gli ufficiali di quei giorni ci sono nomi che ritroveremo nella storia del Novecento.",
   "dati": [
     { "chiave": "Luigi Cadorna", "valore": "Capo di stato maggiore dell'esercito italiano dal 1914. Esonerato nei primi giorni di novembre 1917." },
@@ -148,7 +72,7 @@ var json_protagonisti = {
 var json_morti1GM = {
   "titolo_rapporto": "Rapporto Perdite - Stime Ufficiali",
   "timbro": "Segreto",
-  "riferimento": "1917/CAP-05",
+  "riferimento": "1917/CAP-10",
   "introduzione": "I numeri della guerra e quelli, drammatici, di poche settimane tra ottobre e novembre 1917.",
   "dati": [
     { "chiave": "Soldati Mobilitati", "valore": "Circa 65.000.000" },
@@ -185,49 +109,10 @@ var json_morti1GM = {
   ]
 };
 
-var json_conseguenze = {
-  "titolo_rapporto": "Conseguenze e riscatto",
-  "timbro": "Archiviato",
-  "riferimento": "1917/CAP-06",
-  "introduzione": "Dopo la disfatta l'Italia cambia comandanti, governo e strategia. Un anno dopo arriva la vittoria.",
-  "dati": [
-    { "chiave": "Nuovo capo di stato maggiore", "valore": "Armando Diaz (dal 9 novembre 1917)" },
-    { "chiave": "Nuovo governo", "valore": "Vittorio Emanuele Orlando (dal 30 ottobre 1917)" },
-    { "chiave": "Nuova linea difensiva", "valore": "Fiume Piave e Monte Grappa" },
-    { "chiave": "Aiuti alleati", "valore": "Circa 11 divisioni francesi e britanniche inviate in Italia dopo la conferenza di Rapallo" },
-    { "chiave": "Chiamata alle armi", "valore": "La classe 1899, i «ragazzi del '99», a diciotto anni" },
-    { "chiave": "Inchiesta", "valore": "Commissione d'inchiesta su Caporetto (1918-1919)" },
-    { "chiave": "Riscatto", "valore": "Battaglia di Vittorio Veneto, 24 ottobre - 3 novembre 1918" },
-    { "chiave": "Fine della guerra per l'Italia", "valore": "Armistizio di Villa Giusti, firmato il 3 novembre e in vigore dal 4 novembre 1918" }
-  ],
-  "citazione": {
-    "testo": "La mancata resistenza di reparti della 2ª Armata, vilmente ritiratisi senza combattere o ignominiosamente arresisi al nemico, ha permesso alle forze armate austro-germaniche di rompere la nostra ala sinistra sulla fronte Giulia.",
-    "fonte": "Luigi Cadorna, bollettino del 28 ottobre 1917 (bozza originale)"
-  },
-  "liste": [
-    {
-      "titolo": "Sul piano militare",
-      "voci": [
-        "Si passa dall'offensiva alla difesa a oltranza sul Piave.",
-        "Più attenzione ai soldati: più licenze, vitto migliore, propaganda e assistenza.",
-        "Cadorna viene allontanato dal comando e inviato a Versailles, al Consiglio supremo di guerra alleato."
-      ]
-    },
-    {
-      "titolo": "Sul piano civile",
-      "voci": [
-        "Oltre 400.000 profughi dal Friuli e dal Veneto, accolti in tutta Italia.",
-        "Il governo Orlando chiede al Paese di resistere all'invasione.",
-        "«Caporetto» entra nell'italiano come sinonimo di grave sconfitta."
-      ]
-    }
-  ]
-};
-
 var json_glossario = {
   "titolo_rapporto": "Glossario",
   "timbro": "Consultabile",
-  "riferimento": "1917/CAP-07",
+  "riferimento": "1917/CAP-11",
   "introduzione": "Le parole chiave del dossier, spiegate in modo semplice.",
   "dati": [
     { "chiave": "Isonzo", "valore": "Fiume tra Italia e Slovenia attuali, lungo il quale si combatterono dodici battaglie." },

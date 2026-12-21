@@ -1,4 +1,4 @@
-var elenco = ["dati1GM", "cause_caporetto", "cronologia_caporetto", "protagonisti", "morti1GM", "conseguenze", "glossario"];
+var elenco = ["storia_1914", "storia_italia", "storia_isonzo", "storia_1917", "storia_attacco", "storia_ritirata", "storia_piave", "cause_caporetto", "protagonisti", "morti1GM", "glossario"];
 
 var indirizzi = {};
 for (var i = 0; i < elenco.length; i++) {
@@ -56,6 +56,24 @@ function creaDati(righe) {
     html += '<span class="valore">' + righe[i].valore + "</span>";
     html += "</div>";
   }
+  return html;
+}
+
+function creaStoria(blocchi) {
+  var html = '<div class="storia">';
+  for (var i = 0; i < blocchi.length; i++) {
+    if (typeof blocchi[i] == "string") {
+      html += "<p>" + blocchi[i] + "</p>";
+    } else if (blocchi[i].file) {
+      html += '<figure class="mappa"><a href="' + blocchi[i].file + '" target="_blank">';
+      html += '<img src="' + blocchi[i].file + '" alt="' + blocchi[i].didascalia + '"></a>';
+      html += "<figcaption>" + blocchi[i].didascalia + " (clicca per ingrandire)</figcaption></figure>";
+    } else if (blocchi[i].citazione) {
+      html += '<blockquote class="citazione">«' + blocchi[i].citazione + "»";
+      html += '<span class="fonte-citazione">' + blocchi[i].fonte + "</span></blockquote>";
+    }
+  }
+  html += "</div>";
   return html;
 }
 
@@ -120,7 +138,13 @@ function mostraRapporto(dati) {
     html += '<p class="introduzione">' + dati.introduzione + "</p>";
   }
 
-  html += creaDati(dati.dati);
+  if (dati.storia) {
+    html += creaStoria(dati.storia);
+  }
+
+  if (dati.dati) {
+    html += '<section class="blocco"><h3>Scheda riassuntiva</h3>' + creaDati(dati.dati) + "</section>";
+  }
 
   if (dati.citazione) {
     html += '<blockquote class="citazione">«' + dati.citazione.testo + "»";
