@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Post da WordPress</title>
+<title>Indice progetti TPS</title>
 <style>
 body {
   font-family: Arial, sans-serif;
@@ -15,19 +15,19 @@ body {
 h1 {
   text-align: center;
 }
-.post {
+table {
+  width: 100%;
+  border-collapse: collapse;
   background: white;
-  padding: 15px 20px;
-  margin-bottom: 15px;
-  border-radius: 8px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
 }
-.post h2 {
-  margin-top: 0;
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  text-align: left;
 }
-.data {
-  color: gray;
-  font-size: 14px;
+th {
+  background: #0057b8;
+  color: white;
 }
 a {
   color: #0057b8;
@@ -36,39 +36,85 @@ a {
 </head>
 <body>
 
-<h1>Ultimi post</h1>
-<p id="stato">Caricamento...</p>
-<div id="lista"></div>
+<h1>Indice progetti TPS</h1>
 
-<script>
-const url = "https://wordpress.org/news/wp-json/wp/v2/posts?per_page=10";
-
-fetch(url)
-  .then(function (risposta) {
-    if (!risposta.ok) {
-      throw new Error("Errore " + risposta.status);
-    }
-    return risposta.json();
-  })
-  .then(function (posts) {
-    document.getElementById("stato").innerHTML = "";
-    let html = "";
-    for (let i = 0; i < posts.length; i++) {
-      const p = posts[i];
-      const data = new Date(p.date).toLocaleDateString("it-IT");
-      html += '<div class="post">';
-      html += "<h2>" + p.title.rendered + "</h2>";
-      html += '<p class="data">' + data + "</p>";
-      html += p.excerpt.rendered;
-      html += '<a href="' + p.link + '" target="_blank">Leggi tutto</a>';
-      html += "</div>";
-    }
-    document.getElementById("lista").innerHTML = html;
-  })
-  .catch(function (errore) {
-    document.getElementById("stato").innerHTML = "Impossibile caricare i post (" + errore.message + ")";
-  });
-</script>
+<table>
+  <tr>
+    <th>Progetto</th>
+    <th>File</th>
+    <th>Tipo</th>
+  </tr>
+  <tr>
+    <td>Post WordPress (REST)</td>
+    <td><a href="wordpress.html">wordpress.html</a></td>
+    <td>Pagina</td>
+  </tr>
+  <tr>
+    <td>Anagrafica 1.0</td>
+    <td><a href="ANAGRAFICA/anagrafica1.0.html">ANAGRAFICA/anagrafica1.0.html</a></td>
+    <td>Pagina</td>
+  </tr>
+  <tr>
+    <td>Anagrafica 2.0</td>
+    <td><a href="ANAGRAFICA/anagrafica2.0.html">ANAGRAFICA/anagrafica2.0.html</a></td>
+    <td>Pagina</td>
+  </tr>
+  <tr>
+    <td>Anagrafica 3.0</td>
+    <td><a href="ANAGRAFICA/anagrafica3.0.html">ANAGRAFICA/anagrafica3.0.html</a></td>
+    <td>Pagina</td>
+  </tr>
+  <tr>
+    <td>Anagrafica 4.0</td>
+    <td><a href="ANAGRAFICA/anagrafica4.0.html">ANAGRAFICA/anagrafica4.0.html</a></td>
+    <td>Pagina</td>
+  </tr>
+  <tr>
+    <td>Anagrafica 5.0</td>
+    <td><a href="ANAGRAFICA/anagrafica5.0.html">ANAGRAFICA/anagrafica5.0.html</a></td>
+    <td>Pagina</td>
+  </tr>
+  <tr>
+    <td>Dossier Caporetto</td>
+    <td><a href="caporetto/index.html">caporetto/index.html</a></td>
+    <td>Pagina</td>
+  </tr>
+  <tr>
+    <td>Grafici</td>
+    <td><a href="grafici.html">grafici.html</a></td>
+    <td>Pagina</td>
+  </tr>
+  <tr>
+    <td>Stella</td>
+    <td><a href="stella.html">stella.html</a></td>
+    <td>Pagina</td>
+  </tr>
+  <tr>
+    <td>Prodotti food</td>
+    <td><a href="food.json">food.json</a></td>
+    <td>Dati JSON</td>
+  </tr>
+  <tr>
+    <td>Prodotti non food</td>
+    <td><a href="nonfood.xml">nonfood.xml</a></td>
+    <td>Dati XML</td>
+  </tr>
+  <tr>
+    <td>Script principale</td>
+    <td><a href="app.js">app.js</a></td>
+    <td>JavaScript</td>
+  </tr>
+  <tr>
+    <td>Stile principale</td>
+    <td><a href="style.css">style.css</a></td>
+    <td>CSS</td>
+  </tr>
+  <tr>
+    <td>Readme</td>
+    <td><a href="README.txt">README.txt</a></td>
+    <td>Testo</td>
+  </tr>
+</table>
 
 </body>
 </html>
