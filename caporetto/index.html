@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dossier Militare: Caporetto 1917</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="fascicolo">
+  <header class="intestazione">
+    <div>
+      <h1>Archivio Storico Militare</h1>
+      <div class="codice">Fascicolo n. 1917/CAP - Regio Esercito</div>
+    </div>
+    <div class="timbro">Segreto</div>
+  </header>
+
+  <main class="griglia">
+
+    <aside class="laterale">
+      <div class="scelta">
+        <label for="tipoDati">Seleziona reperto da analizzare:</label>
+        <select id="tipoDati">
+          <option value="" disabled selected>-- Scegli archivio --</option>
+          <option value="dati1GM">Documento: Dati Generali 1GM</option>
+          <option value="morti1GM">Documento: Vittime e Perdite</option>
+          <option value="cronologia_caporetto">Documento: Cronologia Caporetto</option>
+        </select>
+      </div>
+
+      <div class="info">
+        <h3>Indicazioni Operative</h3>
+        <div class="testo-info">
+          <strong>Composizione:</strong> Lavoro per gruppi (max 3 persone).<br>
+          <strong>Valutazione:</strong> Il punteggio finale concorrerà alle materie di Educazione Civica e TPS (Tecnologie e Progettazione di Sistemi).<br>
+          <strong>Elaborazione:</strong> Ricostruzione originale dei contenuti, consentito supporto AI (non generativa).
+        </div>
+
+        <div class="titolo-lista">Testi imprescindibili (Lettura obbligatoria):</div>
+        <ul class="lista">
+          <li>Addio alle armi - Ernest Hemingway</li>
+          <li>Un anno sull'altipiano - Emilio Lussu</li>
+          <li>Della guerra - Von Clausewitz</li>
+        </ul>
+
+        <div class="titolo-lista">Materiale Cinematografico:</div>
+        <ul class="lista">
+          <li>Oh, uomo! (docufilm)</li>
+          <li>Uomini contro - Francesco Rosi</li>
+          <li>La grande guerra - Mario Monicelli</li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="foglio">
+      <div class="contenuto" id="rapporto">
+        <p class="attesa">
+          [ In attesa di estrazione dati dagli archivi... Selezionare un documento dal pannello di controllo. ]
+        </p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="js/dati.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
