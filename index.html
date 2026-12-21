@@ -1,94 +1,63 @@
 <!DOCTYPE html>
 <html lang="it">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home Page</title>
-
-    <style>
-        body {
-            background: linear-gradient(to right, #f0f4f8, #d9e2ec);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 20px;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            background-color: #ffffff;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            border-radius: 8px;
-            overflow: hidden;
-        }
-
-        thead {
-            background-color: #2f80ed;
-            color: white;
-        }
-
-        thead th {
-            padding: 12px 16px;
-            text-align: left;
-            font-weight: bold;
-        }
-
-        tbody td {
-            padding: 12px 16px;
-            border-bottom: 1px solid #e0e0e0;
-        }
-
-        a {
-            color: #2f80ed;
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        a:hover {
-            text-decoration: underline;
-            color: #1c60b3;
-        }
-
-        tbody tr:hover {
-            background-color: #f5faff;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Negozio online</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
-
 <body>
-    <table>
-        <tr>
-            <th>Portfolio lavori TPS</th>
+<header class="top">
+  <a class="logo" href="./">Negozio online</a>
+  <input id="cerca" type="search" placeholder="Cerca un prodotto" aria-label="Cerca">
+  <button id="apriCarrello" class="carrello-btn" aria-label="Apri il carrello">Carrello (<span id="conta">0</span>)</button>
+</header>
+<nav class="tabs" aria-label="Reparti">
+  <button data-tab="tutti" class="on">Tutti</button>
+  <button data-tab="food">Food</button>
+  <button data-tab="nonfood">Non food</button>
+</nav>
+<div id="avviso" role="alert"></div>
+<main class="layout">
+  <aside class="filtri">
+    <label>Categoria <select id="cat"></select></label>
+    <label>Ordina per <select id="ord">
+      <option value="">Rilevanza</option><option value="az">Nome A-Z</option>
+      <option value="asc">Prezzo crescente</option><option value="desc">Prezzo decrescente</option>
+    </select></label>
+    <p id="risultati" class="muted"></p>
+  </aside>
+  <section id="griglia" class="griglia" aria-live="polite"></section>
+</main>
 
-        </tr>
-        <tr>
-            <th>Anagrafica</th>
-            <td><a href="ANAGRAFICA/anagrafica1.0.html">Anagrafica1.0.html</a></td>
-            <td><a href="ANAGRAFICA/anagrafica2.0.html">Anagrafica2.0.html</a></td>
-            <td><a href="ANAGRAFICA/anagrafica3.0.html">Anagrafica3.0.html</a></td>
-            <td> <a href="ANAGRAFICA/anagrafica4.0.html">Anagrafica4.0.html</td>
-            <td> <a href="ANAGRAFICA/anagrafica5.0.html">Anagrafica5.0.html</td>
+<aside id="drawer" class="drawer" aria-label="Carrello" hidden>
+  <div class="drawer-testa"><h2>Il tuo carrello</h2><button id="chiudiCarrello" aria-label="Chiudi">X</button></div>
+  <div id="righe" class="righe"></div>
+  <div class="drawer-piede">
+    <p class="totale">Totale <strong id="totale">€ 0,00</strong></p>
+    <button id="vaiCassa" class="primario">Vai alla cassa</button>
+    <button id="svuota" class="link">Svuota carrello</button>
+  </div>
+</aside>
 
-
-        </tr>
-         <tr>
-            <th>Stella</th>
-            <td> <a href="stella.html">Stella.html</td>
-
-        </tr>
-        <tr>
-            <th>Grafici da oggetto</th>
-            <td> <a href="grafici.html">Grafici.html</td>
-
-        </tr>
-         <tr>
-            <th>Caporetto</th>
-            <td> <a href="caporetto/index.html">Caporetto</td>
-
-        </tr>
-        
-    </table>
+<dialog id="cassa">
+  <form id="modulo" method="dialog">
+    <h2>Dati per lo scontrino</h2>
+    <div class="campi">
+      <label>Nome<input name="nome" required autocomplete="given-name"></label>
+      <label>Cognome<input name="cognome" required autocomplete="family-name"></label>
+      <label class="largo">Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Telefono<input name="tel" type="tel" required pattern="[0-9 +]{6,15}" autocomplete="tel"></label>
+      <label class="largo">Indirizzo<input name="indirizzo" required autocomplete="street-address"></label>
+      <label>CAP<input name="cap" required pattern="[0-9]{5}" inputmode="numeric" autocomplete="postal-code"></label>
+      <label>Città<input name="citta" required autocomplete="address-level2"></label>
+    </div>
+    
+    <div class="azioni"><button type="button" id="annulla" class="link">Annulla</button><button type="submit" class="primario">Scarica scontrino PDF</button></div>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="js/app.js"></script>
 </body>
-
 </html>

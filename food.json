@@ -1,0 +1,12 @@
+{"prodotti":[
+{"id":"F1","nome":"Mele Golden","categoria":"Frutta","prezzo":2.20,"unita":"kg","iva":4,"emoji":"🍎","descrizione":"Mele croccanti e dolci, raccolte in Trentino.","caratteristiche":{"Origine":"Trentino","Calibro":"70-75 mm","Biologico":"No"}},
+{"id":"F2","nome":"Pomodori ciliegino","categoria":"Verdura","prezzo":3.90,"unita":"kg","iva":4,"emoji":"🍅","descrizione":"Piccoli, dolci, ottimi crudi o in padella.","caratteristiche":{"Origine":"Sicilia","Biologico":"Sì"}},
+{"id":"F3","nome":"Zucchine","categoria":"Verdura","prezzo":2.50,"unita":"kg","iva":4,"emoji":"🥒","descrizione":"Zucchine fresche di stagione.","caratteristiche":{"Origine":"Lazio","Biologico":"No"}},
+{"id":"F4","nome":"Quarto posteriore di manzo","categoria":"Carne","prezzo":12.90,"unita":"kg","iva":10,"emoji":"🥩","descrizione":"Taglio da macellare, con osso. Venduto a peso.","caratteristiche":{"Razza":"Piemontese","Frollatura":"21 giorni","Origine":"Italia"}},
+{"id":"F5","nome":"Petto di pollo","categoria":"Carne","prezzo":8.50,"unita":"kg","iva":10,"emoji":"🍗","descrizione":"Fesa di pollo allevato a terra.","caratteristiche":{"Allevamento":"A terra","Origine":"Italia"}},
+{"id":"F6","nome":"Filetto di salmone","categoria":"Pesce","prezzo":24.00,"unita":"kg","iva":10,"emoji":"🐟","descrizione":"Filetto fresco senza pelle.","caratteristiche":{"Origine":"Norvegia","Conservazione":"0-4 °C"}},
+{"id":"F7","nome":"Parmigiano Reggiano 24 mesi","categoria":"Latticini","prezzo":22.00,"unita":"kg","iva":4,"emoji":"🧀","descrizione":"Stagionatura 24 mesi, venduto a peso.","caratteristiche":{"DOP":"Sì","Stagionatura":"24 mesi"}},
+{"id":"F8","nome":"Pasta di Gragnano 500 g","categoria":"Dispensa","prezzo":1.80,"unita":"pezzo","iva":10,"emoji":"🍝","descrizione":"Spaghetti trafilati al bronzo.","caratteristiche":{"Formato":"Spaghetti","Peso":"500 g"}},
+{"id":"F9","nome":"Olio extravergine 1 L","categoria":"Dispensa","prezzo":9.90,"unita":"pezzo","iva":10,"emoji":"🫒","descrizione":"Olio extravergine di oliva, prima spremitura a freddo.","caratteristiche":{"Volume":"1 L","Acidità":"0,3%"}},
+{"id":"F10","nome":"Uova fresche (6)","categoria":"Latticini","prezzo":2.30,"unita":"pezzo","iva":4,"emoji":"🥚","descrizione":"Confezione da 6 uova, categoria A.","caratteristiche":{"Allevamento":"A terra","Confezione":"6 uova"}}
+]}
